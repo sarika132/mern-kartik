@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+
+
+      <style>
+        fieldset{
+            border-radius: 8px;   /* curves the table */
+            overflow: hidden;     /* makes curve visible */
+            border: 2px solid black; }
+
+        table{
+            border-radius: 8px;
+            overflow: hidden; 
+        }
+        
+        </style>
+
+
+</head>
+<body>
+
+    <table width="250">
+    <tr>
+        <td>
+
+   <fieldset >
+    <form action="" method="post" enctype="text/plain">
+
+
+        <!-- Personal Information Section -->
+        <h3>Personal Information</h3>
+
+        <p><label >First Name</label>
+        <br><input type="text" placeholder="Stephanie"></p>
+
+        <p><label>Last Name</label>
+        <br><input type="text" placeholder="Walter"></p>
+
+        <!-- Contact Information Section -->
+        <h3>Contact Information</h3>
+
+        <p><label >Address</label>
+        <br><input type="text" placeholder="23 rue des etoles"></p>
+
+        <p><label>City</label>
+        <br><input type="text" placeholder="Luxembourg"></p>
+
+        <p><label>Zip Code</label>
+        <br><input type="text" placeholder="1160"></p>
+
+        <p><label for="Country">Country</label>
+        <br><select name="Country" id="Country">
+
+                <optgroup label="Luxembourg">
+                    <option value="Luxembourg">Luxembourg</option>
+                    <option value="Diekirch">Diekirch</option>
+                    <option value="Dudelange">Dudelange</option>
+                </optgroup>
+
+            </select>
+        </p>
+
+        <input type="submit" value="Submit">
+
+    </fieldset>
+
+        <td>
+        </tr>
+    </table>
+
+
+</body>
+</html>
