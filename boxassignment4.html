@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Absolute Positioning Example</title>
+    <style>
+        body {
+
+            margin: 0;
+            padding: 0;
+            background-color: #c5f7fc;
+        }
+        .first{
+            margin-top: 0%;
+        }
+        .container {
+            width: 80%;
+            background-color: #fff;
+            border: 1px solid #4c999b;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border: 3px #4c999b;
+           position: absolute;
+           top: 80px;
+           left:120px;
+           
+           
+        }
+        .header-content {
+            display: flex;
+            padding: 15px;
+            border-bottom: 1px solid #4c999b;
+            border: #4c999b solid 3px;
+            top: 0%;
+        }
+        .image-container {
+            flex-basis: 200px;
+            right :0%;;
+            top: 0%;
+            height: 200px;
+            z-index: 1;
+
+        }
+        .image-container img {
+            width: 300px;
+            height: 200px;
+            display: block;
+          border: 3px solid #4c999b;
+            position: absolute;
+
+            z-index: 1;
+        }
+        .text-content {
+            flex-grow: 1;
+        }
+        h1 {
+            margin-top: 0;
+            color: #333;
+        }
+        p {
+            color: #666;
+            line-height: 1.4;
+        }
+        .footer {
+            background-color: #4c999b;
+            padding: 10px 15px;
+            font-size: 12px;
+            color: #f9f9f9;
+            border-top: 1px solid #4c999b;
+        }
+    </style>
+</head>
+<body>
+    <div class="image-container">
+                <!-- Placeholder for the dog image -->
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwrP_6B2HGbF1u-YFlGHj9s6uK93wiiVg4IZaq7bMt4vzsVh5bFUqHQkw&s" alt="Dog img">
+            </div>
+
+    <div class="container">
+        <div class="header-content">
+            <div class="text-content">
+                <h1>Absolute Positioning</h1>
+                <p>Absolute positioning places an element at a precise location relative to its nearest positioned ancestor, or the initial containing block (the <html> element) if no positioned ancestor exists. It takes the element completely out of the normal document flow, so it doesn't affect the position of other elements, and other elements are positioned as if it doesn't exist. The element is removed from the standard layout, and the space it would have occupied is closed off, making room for subsequent elements.</p>
+            </div>
+        </div>
+        <div class="footer">
+            © 2011 LearnWebCode
+    </div>
+    </div>
+
+</body>
+</html>
+

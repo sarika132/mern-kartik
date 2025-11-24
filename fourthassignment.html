@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Assignment</title>
+
+   
+
+    <style>
+        
+
+        .box {
+            background-color: #f1b15d; 
+            border: 2px solid black;
+            padding: 10px;
+            color: black;
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            border: 2px solid black;
+        }
+
+        .box-1{
+            height: 500px;
+            width: 500px;
+            background-color: rgb(196, 194, 194);
+
+        }
+
+        #box1 {
+            width: 150px;
+            height: 150px;
+            top: 20px;
+            left: 20px;
+            z-index: 1;
+        }
+
+        #box2 {
+            width: 150px;
+            height: 150px;
+            top: 100px;
+            left: 100px;
+            z-index: 2; /* Placed above box 1 and box 3 */
+        }
+
+        #box3 {
+            width: 150px;
+            height: 150px;
+            top: 180px;
+            left: 20px;
+            z-index: 1;
+        }
+    </style>
+</head>
+
+
+<body><div class="box-1" id="parent">
+    <div class="box" id="box1">box 1</div>
+    <div class="box" id="box2">box 2</div>
+    <div class="box" id="box3">box 3</div>
+    </div>
+</body>
+
+</html>
