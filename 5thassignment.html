@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>The Hobbit</title>
+
+<style>
+    body {
+        background-color: #b9b8b8;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        padding: 40px 0;
+        font-family: Arial, sans-serif;
+    }
+
+    /* Card container */
+    .card {
+        width: 80%;
+        max-width: 850px;
+        background: white;
+        border-radius: 6px;
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    /* Header background */
+    .card-header {
+        position: relative;
+        height: 300px;
+        background-image: url("https://www.slashfilm.com/img/gallery/the-hobbit-the-battle-of-the-five-armies-poster/intro-import.jpg");
+        background-size: cover;
+        background-position: center;
+        color: white;
+        text-shadow: 1px 1px 3px black;
+    }
+
+    /* Poster inside header */
+    .poster {
+        position: absolute;
+        bottom: -60px;
+        left: 40px;
+        width: 160px;
+        border-radius: 4px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+    }
+
+    /* Play button */
+    .play-button {
+        position: absolute;
+        bottom: -15px;
+        left: 105px;
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        background: rgba(0,0,0,0.7);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-size: 20px;
+        cursor: pointer;
+    }
+
+    /* Header text */
+    .header-text {
+        position: absolute;
+        bottom: 20px;
+        left: 230px;
+    }
+
+    .header-text h1 {
+        margin: 0;
+        font-size: 32px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+        margin-top: 5px;
+        opacity: 0.9;
+    }
+
+    .rating {
+        font-size: 16px;
+        margin-top: 10px;
+    }
+
+    .stars {
+        color: gold;
+        margin-right: 6px;
+        font-size: 20px;
+    }
+
+    /* Bottom content */
+    .card-body {
+        margin-top: 70px;
+        padding: 25px 30px;
+        display: flex;
+        gap: 25px;
+    }
+
+    .left {
+        width: 160px;
+        text-align: center;
+    }
+
+    .genres {
+        margin-top: 20px;
+    }
+
+    .genre-tag {
+        display: inline-block;
+        background: #ddd;
+        padding: 5px 12px;
+        margin: 5px 3px;
+        border-radius: 15px;
+        font-size: 12px;
+        text-transform: uppercase;
+    }
+
+    .right {
+        top: 10px;
+        flex: 1;
+        font-size: 15px;
+        line-height: 1.4;
+        color: #333;
+    }
+
+    .avatars {
+        margin-top: 18px;
+        display: flex;
+    }
+
+    .avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: #555;
+        margin-right: 10px;
+        border: 2px solid #2c2c2c;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+    <!-- Background Header -->
+    <div class="card-header">
+
+        <img class="poster" src="https://upload.wikimedia.org/wikipedia/en/e/e7/The_Hobbit_-_The_Battle_of_the_Five_Armies.png">
+
+        <div class="play-button">▶</div>
+
+        <div class="header-text">
+            <h1>The Hobbit</h1>
+            <div class="subtitle">The Battle of the Five Armies</div>
+            <div class="rating">
+                <span class="stars">★★★★☆</span> ❤️109 ratings
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+
+        <div class="left">
+            <div class="genres">
+                <span class="genre-tag">action</span>
+                <span class="genre-tag">fantasy</span>
+                <span class="genre-tag">adventure</span>
+            </div>
+        </div>
+
+        <div class="right">
+            <p>Bilbo Baggins is swept into a quest to reclaim the lost Dwarf
+            <br> Kingdom of Erebor from the fearsome dragon Smaug. 
+            <br>Approached out of the blue by the wizard Gandalf the Grey, 
+            <br>Bilbo finds himself joining a company of thirteen dwarves led 
+            <br>by the legendary warrior, Thorin Oakenshield. Their journey 
+            <br>will take them into the Wild; through... <a href="#" class="read-more">read more</a></p>
+
+            <div class="avatars">
+                <div class="avatar"></div>
+                <div class="avatar"></div>
+                <div class="avatar"></div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

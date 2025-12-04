@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex CSS Assignment</title>
+
+    <!-- <link rel="stylesheet" href="index.css"> -->
+
+
+    <style>
+      @import url('https://images.pexels.com/photos/163077/mario-yoschi-figures-funny-163077.jpeg');
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .bbutton{
+        position: absolute;
+        top: 580px;
+        left: 100px;
+        height: 50px;
+        width: 200px;
+        background-color: rgb(73, 215, 73);
+        color: white;
+        border: none;
+        border-radius: 4px;
+        font-size: 18px;
+      }
+      .buttonn{
+        position: absolute;
+        top: 580px;
+        left: 320px;
+        height: 50px;
+        width: 120px;
+        background-color: white;
+        color: rgb(28, 26, 26);
+        border: black 1px solid;
+        border-radius: 4px;
+        font-size: 16px;
+      }
+      .buttonh{
+        position: absolute;
+        top: 220px;
+        left: 100px;
+        height: 30px;
+        width: 80px;
+        background-color: rgb(73, 215, 73) ;
+        color: white;
+        border:  rgb(73, 215, 73) 1px solid;
+        border-radius: 20px;
+        font-size: 16px;
+      }
+        .buttoon{
+            position: absolute;
+            top: 53px;
+            left: 1300px;
+            height: 30px;
+            width: 80px;
+            color: rgb(28, 26, 26);
+            border: white 1px solid;
+            background-color: white;
+            font-size: 20px;
+        }
+        .buttton{
+            position: absolute;
+            top: 50px;
+            left: 1400px;
+            height: 40px;
+            width: 100px;
+            background-color: rgb(73, 215, 73) ;
+            color: white;
+            border: rgb(73, 215, 73) 1px solid;
+            border-radius: 5px;
+            font-size: 20px;
+        }
+
+      .bx {
+        height: 800px;
+        width: 1600px;
+        border: 1px solid black;
+        background-color:white ;
+        background-repeat: no-repeat;
+        background-position: right center;
+        position: relative;
+        font-size: 40   px;
+        
+      }
+      h1 {
+        font-family: Arial, sans-serif;
+        font-size: 50px;
+        color: black;
+        position: relative;
+        top: 250px;
+        left: 100px;
+      }
+      .pra {
+        font-family: Arial, sans-serif;
+        font-size: 20px;
+        color: rgb(54, 52, 52);
+        position: absolute;
+        top: 470px;
+        left: 100px;
+      }
+      .immage {
+        position: absolute;
+        top: 200px;
+        left: 900px;
+        border: white 1px solid;
+        border-radius: 10px;
+        height: 400px;
+        width: 650px;
+        
+      }
+      .img {
+        position: absolute;
+        top: 20px;
+        left: 40px;
+        
+      }
+
+      .item{
+        width:200px ;
+        flex-grow: 1;
+      }
+      .item1 {
+        background-color: white;
+        
+      }
+      .item2{
+        background-color: white;
+        align-self: start;
+      }
+      .item3 {
+        background-color: white;
+      }
+      .item4 {
+        background-color:white;
+      }
+    </style>
+
+  </head>
+
+  <body>
+    
+    <div class="bx">
+      <div class="h1">
+        <div class="img">
+      <img src="assets/images/Fleximg.png" alt="Description of image" />
+      </div>
+      <img class="immage" src="https://images.unsplash.com/photo-1572521165329-b197f9ea3da6?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8b2ZmaWNlJTIwd29ya3NwYWNlfGVufDB8fDB8fHww" alt="Description of image" />
+      </div>
+        <h1>A small business is
+        <br>only as good as its
+        <br>tools.
+      </h1></div>
+      <div class="pra"><p>We're different.Flex is only saas business platform that
+        <br>lets you run your business on one plateform, seamlessly
+        <br>across all digital channels.
+      </p></div>
+      <button class="bbutton">Request a Demo</button>
+      <button class="buttonn">Sign up</button>
+      <button class="buttonh">HEADER</button>
+      <button class="buttoon">Log In</button>
+      <button class="buttton">Sign Up</button>
+
+    </div>
+
+
+
+
+  </body>
+
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Grid</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .first{
+            display: grid;
+            height: 100%;
+            width:100%;
+            gap: 10px;
+            background-color: azure;
+            padding: 49px 400px;
+
+        }
+        .bg{
+            max-width: 800px;
+            height: 600px;
+            display: grid;
+            grid-template-columns: 200px 200px 200px 200px;
+            grid-template-rows: 400px 200px;
+        }
+        .i1{
+            background-color: rgb(60, 201, 248);
+            grid-row: span 2; 
+        }
+        .i2{
+            background-color: rgb(224, 129, 241);
+            grid-column: span 3;
+            grid-row: span 2;
+        }
+        .sbg{
+            max-width: 850px;
+            height: 550px;
+            display: grid;
+            grid-template-columns: 850px;
+            grid-template-rows: 120px 310px 120px;
+            opacity: 70%;
+            position: absolute;
+            top: 75px;
+            left: 375px;
+        }
+        .x1{
+            background-color: orangered;
+        }
+        .x2{
+            background-color: yellow;
+        }
+        .x3{
+            background-color: rgb(18, 249, 18); 
+        }
+        .bb{
+            max-width: 800px;
+            height: 550px;
+            display: grid;
+            grid-template-columns: 200px 600px;
+            grid-template-rows: 120px 310px 120px;
+            position: absolute;
+            left: 24px;
+            opacity: 70%;
+        }
+        .box {
+            font-size: 40px;
+            border: 2px solid black;
+            align-content: center;
+            text-align: center; 
+        }
+        .b1{
+            background-color: red;
+             grid-column: span 2;
+
+        }
+        .b2{
+            background-color:rgb(201, 247, 156);
+            grid-row: span 2;  
+        }
+        .b3{
+            background-color:orange; 
+        }
+        .b4{
+            background-color:limegreen;   
+        }
+
+    </style>
+</head>
+<body>
+    <div class="first">
+        <div class="bg">
+            <div class="item i1"></div>
+            <div class="item i2"></div>
+
+            <div class="sbg">
+                <div class="x x1"></div>
+                <div class="x x2"></div>
+                <div class="x x3"></div>
+
+                 <div class="bb">
+                    <div class="box b1">Header</div>
+                    <div class="box b2">Nav</div>
+                    <div class="box b3">Content</div>
+                    <div class="box b4">Footer</div>
+                 </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

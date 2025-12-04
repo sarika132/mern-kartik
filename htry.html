@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Card Assignment</title>
+    <style>
+        body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card-container {
+    display: grid;
+    /* Creates 3 columns of equal width with an automatic number of rows */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px; /* Spacing between cards */
+    max-width: 1200px;
+    width: 100%;
+}
+
+.card {
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    width: 250px;
+    flex-direction: column;
+    justify-content: space-between; /* Distributes space vertically within the card */
+    max-height: 300px;
+
+}
+
+/* Specific styles for each color variation */
+.card-purple {
+    background-color: #6a0dad; /* A vibrant purple */
+    color: white;
+}
+
+.card-blue {
+    background-color: #007bff; /* A standard blue */
+    color: white;
+}
+
+.card-dark-blue {
+    background-color: #004085; /* A darker blue */
+    color: white;
+}
+
+.card-white {
+    background-color: #ffffff;
+    color: #333;
+    border: 1px solid #ddd;
+}
+
+.tag {
+    font-size: 0.8em;
+    font-weight: bold;
+    padding: 10px 10px;
+    border-radius: 20px;
+    border: 1px solid white;
+    display: inline-block;
+    margin-bottom: 15px;
+    /* Tag colors specific to card background */
+     
+}
+.tag1 {
+    font-size: 0.8em;
+    font-weight: bold;
+    color:#007bff;
+    padding: 10px 10px;
+    border-radius: 20px;
+    border: 1px solid blue;
+    display: inline-block;
+    margin-bottom: 15px;
+    /* Tag colors specific to card background */
+    background-color: rgba(255, 255, 255, 0.3); 
+}
+
+.card-white .tag {
+    background-color: #e0e0e0;
+    color: #6a0dad; /* Matching the purple card's main color */
+}
+
+.card-title {
+    font-size: 1.2em;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.card-text {
+    font-size: 0.9em;
+    line-height: 1.4;
+    margin-bottom: 20px;
+    opacity: 0.8;
+    flex-grow: 1; /* Allows text to grow and push "View More" to the bottom */
+}
+
+.view-more {
+    color: inherit; /* Inherits text color from parent card */
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    align-self: flex-start; /* Aligns link to the start of the cross axis */
+}
+
+/* Basic Responsiveness using media query */
+@media (max-width: 768px) {
+    .card-container {
+        /* Changes to 1 column on smaller screens */
+        grid-template-columns: 1fr; 
+    }
+}
+
+    </style>
+
+</head>
+<body>
+    <div class="card-container">
+        <!-- Card 1: Purple -->
+        <div class="card card-purple">
+            <div class="tag">WHAT'S NEW</div>
+            <h2 class="card-title">Our Video Conference Integration Are now free-Forever</h2>
+            <p class="card-text">Integrate for free with Zoom, Microsoft Teams, and GoToMeeting to stay connected in 2020 and beyond.</p>
+            <a href="#" class="view-more">View More &rarr;</a>
+        </div>
+
+        <!-- Card 2: Blue -->
+        <div class="card card-blue">
+            <div class="tag">CREATING CALENDLY</div>
+            <h2 class="card-title">What working from home is really like during a pandemic</h2>
+            <p class="card-text">Nothing is "normal," but work and life can find balance if your company supports you.</p>
+            <a href="#" class="view-more">View More &rarr;</a>
+        </div>
+
+        <!-- Card 3: Dark Blue -->
+        <div class="card card-dark-blue">
+            <div class="tag">SALES</div>
+            <h2 class="card-title">Convert 60% more PPC leads into bookings using Black Propeller's secret weapon</h2>
+            <p class="card-text">John Thornton of PPC agency Black Propeller explains how Calendly transforms his clients campaigns.</p>
+            <a href="#" class="view-more">View More &rarr;</a>
+        </div>
+
+        <!-- Card 4: White -->
+        <div class="card card-white">
+            <div class="tag1">SALES</div>
+            <h2 class="card-title">Deploying virtual appointments on your retail website</h2>
+            <p class="card-text">Learn what to consider when deploying virtual appointments on your retail website.</p>
+            <a href="#" class="view-more">View More &rarr;</a>
+        </div>
+
+        <!-- Card 5: White -->
+        <div class="card card-white">
+            <div class="tag1">CUSTOMER STORIES</div>
+            <h2 class="card-title">Accelerated sales cycle picks up new 828 partners for Lyft</h2>
+            <p class="card-text">Lyft is onboarding twice the customers they did before trying Calendly.</p>
+            <a href="#" class="view-more">View More &rarr;</a>
+        </div>
+        
+        <!-- Card 6: White -->
+        <div class="card card-white">
+            <div class="tag1">CREATING CALENDLY</div>
+            <h2 class="card-title">Motherly advice from Calendly employees</h2>
+            
+            <p class="card-text">Calendians share life lessons leamed from their mother or throughout their own motherhood journey.</p>
+            <a href="#" class="view-more">View More &rarr;</a>
+        </div>
+    </div>
+</body>
+</html>

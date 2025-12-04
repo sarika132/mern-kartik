@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kill Bill: Vol. 1 Card</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card-container {
+            width: 600px;
+            background-color: #140e0e;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        .main-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .image-cell {
+            width: 37%;
+            height: 100%;
+            background-color: #ffcc00; /* Yellow background */
+            padding: 10px; /* Added padding to ensure image fits well */
+            vertical-align: top;
+        }
+        .movie-image {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+        .info-cell {
+            width: 60%;
+            padding: 20px;
+            vertical-align: top;
+        }
+        .title {
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #faf8f8;
+        }
+        .metadata-table {
+            width: 100%;
+            margin-bottom: 15px;
+            font-size: 14px;
+            color: #bebdbd;
+        }
+        .metadata-table td {
+            padding: 0;
+        }
+        .rating {
+            color: #e3e3e2;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+        .description {
+            font-size: 14px;
+            color: #faf8f8;
+            line-height: 1.4;
+            margin-bottom: 15px;
+        }
+        .readmore {
+            color: #ffcc00;
+            text-decoration: none;
+            font-size: 14px;
+            display: block;
+            margin-bottom: 15px;
+        }
+        .watch-button {
+            display: inline-block;
+            padding: 8px 15px;
+            background-color: #070704;
+            color: #ffcc00;
+            border:2px solid #ffcc00;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+        <table class="main-table">
+            <tr>
+                <td class="image-cell">
+                    <!-- Placeholder for the image -->
+                    <img src="data:image/jpeg;base64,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" alt="The Bride from Kill Bill" class="movie-image">
+                </td>
+                <td class="info-cell">
+                    <div class="title">Kill Bill: VOL. 1</div>
+                    
+                    <table class="metadata-table">
+                        <tr>
+                            <td>2003</td>
+                            <td>111 min</td>
+                            <td>Action</td>
+                        </tr>
+                    </table>
+
+                    <div class="rating">★ ★ ★ ★ ★ ★ ★ ★ ★ ★</div> <!-- 8 out of 10 stars -->
+
+                    <div class="description">
+                        The lead character, called The Bride, was a member
+                        <br> of the Deadly Viper Assassination Squad, led by her lover Bill Upon realizing she was pregnant with Bill's child, The Bride decided to escape her life as a killer She fled to Texas, met a young man, whe, on the day
+                        <br> of their wedding rehearsal was gunned down by
+                    </div>
+                    <a href="#" class="readmore">Read more</a>
+                    
+                    <a href="#" class="watch-button">► WATCH TRAILER</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>

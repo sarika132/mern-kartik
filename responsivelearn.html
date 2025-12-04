@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microsoft</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+
+      header {
+        padding: 15px ;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .left {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .right {
+        display: flex;
+        gap: 20px;
+      }
+
+      a {
+        text-decoration: none;
+        color: #535353;
+
+      }
+
+      a:hover {
+        text-decoration: underline 3px solid;
+        text-underline-offset: 4px;
+      }
+
+      .hero {
+        height: 250px;
+        background-image: url('https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Grid-Container-Feature-MSCOM-BlackFriday-Merch-FY26HOLPM?scl=1');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+
+      }
+
+      .info h1 {
+        font-size: 3.0rem;
+      }
+
+      .deals {
+        padding: 10px 15px;
+        font-weight: 600;
+        font-size: 16px;
+      }
+
+       .second {
+        width: 100%;
+        height: auto;
+        padding: 40px;
+      }
+
+       body{
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 10px;
+    }
+
+    .cards-container{
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 25px;
+    }
+
+    .card{
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0px 2px 12px rgba(0,0,0,0.15);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card img{
+        width: 100%;
+        height:200px;
+        object-fit: cover;
+        border-radius: 20px 20px 20px 20px;
+    }
+
+    .content{
+        padding: 20px;
+        flex-grow: 1;
+    }
+
+    .title{
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    .desc{
+        font-size: 15px;
+        color: #444;
+        margin-bottom: 22px;
+    }
+
+    .btn{
+        background: #0b78e3;
+        color: white;
+        text-decoration: none;
+        padding: 10px 18px;
+        border-radius: 8px;
+        display: inline-block;
+        width: fit-content;
+        font-size: 14px;
+    }
+    .imgg{
+      
+      border: 8px solid white;
+      border-radius: 15px;
+    }
+
+
+      @media(max-width: 640px) {
+        .right {
+          display: none;
+        }
+
+      }
+
+      @media(max-width: 544px) {
+        .left {
+          flex-direction: column;
+        }
+      }
+     
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+
+  <body>
+
+    <div class="box">
+      <h1>Changes</h1>
+      <button onclick="someChange()">Click To Change</button>
+    </div>
+
+
+
+    <header>
+ 
+      <div class="left">
+        <div class="logo">
+          <img style="height: 23px;" src="assets/images/sirsended/logo.png" alt="logo">
+        </div>
+        <nav>
+          <a href="">Microsoft 365</a>
+          <a href="">Teams</a>
+          <a href="">Copilot</a>
+          <a href="">Windows</a>
+          <a href="">Surface</a>
+          <a href="">Xbox</a>
+          <a href="">Cyber Week Deals</a>
+          <a href="">Small Business</a>
+          <a href="">Support</a>
+        </nav>
+      </div>
+
+
+
+
+      <div class="right">
+        <a href="">All Microsoft</a>
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-solid fa-cart-shopping"></i>
+        <i class="fa-solid fa-circle-user"></i>
+
+      </div>
+
+
+
+    </header>
+
+
+
+    <section class="hero">
+      <div class="info">
+        <h1>Cyber Week is here</h1>
+        <p style="margin: 10px 0; font-size: 20px;">Don't miss your chance to save on select Surface,Xbox,and more</p>
+        <button class="deals">
+          Shop deals
+        </button>
+
+      </div>
+      <div class="hero-image">
+        <img style="height: 200px; " 
+          src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Feature-MSCOM-BlackFriday-Merch-FY26HOLPM:VP4-1468x826?fmt=png-alpha"
+          alt="">
+      </div>
+    </section>
+
+
+    <!-- Second Div -->
+     <br><div class="Sd">
+      <div class="second">
+      <img class="one" src="assets/images/cedS.png" alt="">
+      <img class="one" src="assets/images/cwdX.png" alt="">
+      <img src="assets/images/cwdX.png" alt="">
+      <img src="assets/images/sbd.png" alt="">
+      <img class="last" src="assets/images/cym.png" alt="">
+      </div>
+     </div>
+
+
+<div>
+  <h1></h1>
+     <div class="cards-container">
+
+    <!-- Card 1 -->
+    <div class="card">
+        <img class="imgg" src="assets/images/sirsended/card7.png" alt="AI illustration"> 
+        <div class="content">
+            <div class="title">Turning words into apps</div>
+            <div class="desc">
+                “Vibe coding” allows people to build software by talking through an idea with a Microsoft AI tool that writes the code.
+            </div>
+            <a href="#" class="btn">Learn more</a>
+        </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+        <img class="imgg" src="assets/images/sirsended/card2.png" alt="Nature image">
+        <div class="content">
+            <div class="title">The future of conservation</div>
+            <div class="desc">
+                Researchers hope that a new AI tool will help biologists locate and restore bogs, marshes, and other vital wetlands.
+            </div>
+            <a href="#" class="btn">Find out how</a>
+        </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+        <img class="imgg" src="assets/images/sirsended/card3.png" alt="Researcher image">
+        <div class="content">
+            <div class="title">Your new on-call assistant</div>
+            <div class="desc">
+                Here are six ways Researcher, an AI agent in Microsoft 365 Copilot, can help you knock your toughest work tasks out of the park.
+            </div>
+            <a href="#" class="btn">Learn more</a>
+        </div>
+    </div>
+
+</div>
+</div>
+
+
+
+   <script>
+
+      const h1Element = document.querySelector('.box h1');
+
+      const someChange = () => {
+        h1Element.style.color = 'red';
+        h1Element.style.fontSize = '40px';
+
+      }
+
+    </script>
+    <!-- Used to change and call another function -->
+
+    <script>
+      const rev = ScrollReveal({
+        
+      });
+
+
+
+      rev.reveal('.left', {
+        delay: 100,
+        duration: 1000,
+        reset: true,
+        origin: 'left',
+        distance: '100px'
+      });
+
+       rev.reveal('.hero', {
+        delay: 100,
+        duration: 1000,
+        reset: true,
+        origin: 'buttom',
+        distance: '100px'
+      });
+
+       rev.reveal('.right', {
+        delay: 100,
+        duration: 1000,
+        reset: true,
+        origin: 'right',
+        distance: '100px'
+      });
+
+
+    </script>
+
+  </body>
+
+</html>
