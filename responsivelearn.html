@@ -15,22 +15,36 @@
 
 
       header {
-        padding: 15px ;
+        padding: 20px ;
         display: flex;
         justify-content: space-between;
         align-items: center;
+            opacity: 0;
+            transform: translateY(-20px);
+            animation: slideDown 1s ease-out forwards;
+      }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
       }
 
       .left {
         display: flex;
         align-items: center;
-        gap: 20px;
+        gap: 30px;
       }
 
       nav {
         display: flex;
         flex-wrap: wrap;
-        gap: 20px;
+        gap: 30px;
       }
 
       .right {
@@ -50,7 +64,8 @@
       }
 
       .hero {
-        height: 250px;
+        width: 100%;
+        height: 350px;
         background-image: url('https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Grid-Container-Feature-MSCOM-BlackFriday-Merch-FY26HOLPM?scl=1');
         background-repeat: no-repeat;
         background-position: center;
@@ -71,13 +86,107 @@
         font-weight: 600;
         font-size: 16px;
       }
+              .info {
+            opacity: 0;
+            transform: translateX(-50px);
+            animation: slideLeft 1s ease-out forwards;
+            animation-delay: 0.4s;
+        }
+        /* Left animation */
+        @keyframes slideLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
 
-       .second {
-        width: 100%;
-        height: auto;
-        padding: 40px;
-      }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
 
+        /* Right image animation */
+        .hero-image {
+            opacity: 0;
+            transform: translateX(50px);
+            animation: slideRight 1s ease-out forwards;
+            animation-delay: 0.6s;
+        }
+
+        @keyframes slideRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+
+        /* Blue section */
+        .ask {
+  margin: 40px 0;
+  min-width: 300px;
+  padding: 0 45px;
+}
+.container {
+  background: #5e7bcc;
+  background: linear-gradient(90deg,#0965b0 5%,#013d6c 25%,#013d6c 80%,#1b4e84 100%);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+  padding: 50px 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+.input {
+  position: relative;
+  width: 50%;
+  min-width: 250px;
+  height: 50px;
+  border-radius: 8px;
+  padding: 0 15px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+}
+.send {
+  position: absolute;
+  right: 25px;
+  color: #013d6c;
+}
+.input input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  padding: 10px;
+  color: white;
+  font-size: 1rem;
+  outline: none;
+  border-radius: 10px;
+}
+.ask-btn {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.ask-btn button {
+  padding: 10px 15px;
+  border-radius: 40px;
+  color: white;
+  background-color: #4083ba;
+  border: 2px solid white;
+  opacity: 1;
+  font-size: 13px;
+  font-weight: 400;
+}
+/* card3 */
        body{
         font-family: Arial, sans-serif;
         margin: 0;
@@ -85,11 +194,11 @@
     }
 
     .cards-container{
-        max-width: 1200px;
+        max-width: 1300px;
         margin: auto;
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-        gap: 25px;
+        gap: 50px;
     }
 
     .card{
@@ -102,7 +211,7 @@
     }
 
     .card img{
-        width: 100%;
+        width: 95%;
         height:200px;
         object-fit: cover;
         border-radius: 20px 20px 20px 20px;
@@ -141,6 +250,452 @@
       border-radius: 15px;
     }
 
+    /*  Cards  */
+    .deals {
+  margin: 30px 0;
+  padding: 10px 10px;
+}
+.deals ul {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.deals a {
+  color: #002948;
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+.deals li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.deals img {
+  height: auto;
+  width: 35px;
+}
+
+.promo-card {
+  padding: 20px 45px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 10px;
+}
+.btnB{
+        background: #0b78e3;
+        color: white;
+        text-decoration: none;
+        padding: 10px 18px;
+        border-radius: 8px;
+        display: inline-block;
+        width: fit-content;
+        font-size: 16px;
+}
+   .item {
+  max-width: auto;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  border-radius: 20px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  background-color: white;
+}
+.item .title {
+  padding: 20px 20px;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+  align-items: start;
+}
+.item .promo-img {
+  overflow: hidden;
+  border-radius: 20px;
+  max-width: 100%;
+}
+.promo-img img {
+  width: 100%;
+}
+.promo-btn button {
+  padding: 15px 15px;
+  background-color: #006dc1;
+  opacity: 0.9;
+  color: white;
+  border: none;
+  font-weight: 700;
+  border-radius: 10px;
+}
+.promo-btn {
+  padding: 20px;
+}
+.item h4 {
+  background-color: purple;
+  display: inline-block;
+  padding: 5px;
+  border-radius: 5px;
+  color: white;
+  font-weight: 500;
+}
+
+.business-card {
+  padding: 20px 45px;
+  margin: 20px 0;
+  overflow: auto;
+  width: 100%;
+  height: 450px;
+  display: flex;
+  gap: 20px;
+}
+
+        /* Right image animation */
+        .business-card {
+            opacity: 0;
+            transform: translateX(50px);
+            animation: slideRight 7s ease-out forwards;
+            animation-delay: 0.6s;
+        }
+
+        @keyframes slideRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+.card {
+  flex-shrink: 0;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  border-radius: 20px;
+  gap: 20px;
+  min-width: 300px;
+}
+.card-info {
+  padding: 20px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  width: 100%;
+  gap: 10px;
+}
+.card-info p {
+  font-size: large;
+}
+
+.btnnn button {
+  color: white;
+  border-radius: 10px;
+  border: none;
+  background-color: #006dc1;
+  opacity: 0.9;
+  padding: 15px 20px;
+  font-size: medium;
+  font-weight: 500;
+}
+.card-img {
+  padding: 10px;
+  width: 100%;
+}
+.card-img img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.business {
+  background-color: #dceef8;
+  padding: 50px 45px;
+  margin: 50px 0;
+}
+.business h1 {
+  padding: 10px 0;
+}
+.ai {
+  margin-top: 90px;
+}
+.grid-aicard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+.aiitems {
+  max-width: auto;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  border-radius: 20px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  background-color: white;
+}
+.aiitems .title {
+  padding: 20px 20px;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+  align-items: start;
+}
+.aiitems .promo-img {
+  overflow: hidden;
+  border-radius: 20px;
+  max-width: 100%;
+}
+.social-media {
+  margin-top: 100px;
+}
+
+
+@media (max-width: 1360px) {
+  .right {
+    display: none;
+  }
+}
+@media (max-width: 700px) {
+  .left {
+    display: flex;
+    flex-direction: column;
+  }
+}
+@media (max-width: 985px) {
+  .display {
+    display: flex;
+    flex-direction: column-reverse;
+    height: auto;
+    gap: 30px;
+    flex-wrap: nowrap;
+    align-items: center;
+  }
+  .banner-img img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+  }
+  .info {
+    padding: 20px;
+  }
+}
+@media (max-width: 585px) and (min-width: 350px) {
+  .display {
+    display: flex;
+    flex-direction: column-reverse;
+    height: auto;
+    /* padding: 40px; */
+    align-items: center;
+    padding: 0 10px;
+  }
+  .banner-img {
+    height: auto;
+    width: auto;
+  }
+}
+@media (max-width: 800px) {
+  .card {
+    display: grid;
+    /* grid-template-rows: 1fr 0.5fr; */
+    grid-template-columns: 1fr;
+  }
+  .card-img {
+    grid-row: 1;
+  }
+  .card-info {
+    padding: 20px;
+  }
+}
+@media (max-width: 1030px) {
+  .grid-aicard {
+    display: grid;
+    /* grid-template-rows: 1fr 0.5fr; */
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+  }
+}
+@media (max-width: 1320px) {
+  .card-grid {
+    display: grid;
+    /* grid-template-rows: 1fr 0.5fr; */
+    grid-template-columns: 1fr 1fr;
+    /* grid-template-rows: auto auto; */
+  }
+}
+@media (max-width: 800px) {
+  .card-grid {
+    display: grid;
+    /* grid-template-rows: 1fr 0.5fr; */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    /* grid-template-rows: auto auto; */
+  }
+}
+@media (max-width: 500px) {
+  .card-grid {
+    grid-template-columns: 1fr; /* single column */
+  }
+} 
+
+    /* Footer-card */
+    .footer-card {
+  padding: 5px 45px;
+  margin: 20px 0;
+  overflow: auto;
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  height: 600px;
+}
+
+.cards {
+  padding: 20px;
+  flex-shrink: 0;
+  width: 100%;
+  height: 90%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  box-shadow: rgba(4, 4, 4, 0.24) 0px 3px 8px;
+  border-radius: 20px;
+  gap: 20px;
+  min-width: 400px;
+}
+.cards-info {
+  padding: 10px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 90%;
+  width: 100%;
+  gap: 10px;
+}
+.cards-info p {
+  font-size: large;
+}
+
+.cards-img {
+  padding: 20px;
+  width: 100%;
+}
+.cards-img img {
+  width: 100%;
+  height: 90%;
+  border-radius: 10px;
+}
+    .btnn{
+        background: #0b78e3;
+        color: white;
+        text-decoration: none;
+        padding: 10px 18px;
+        border-radius: 8px;
+        display: inline-block;
+        width: fit-content;
+        font-size: 16px;
+    }
+
+
+
+    /* Social Media */
+    .social-media {
+    margin-top: 80px;
+    }
+.social-container {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 1;
+  gap: 10px;
+  align-items: center;
+}
+.social-container h3 {
+  font-size: 40px;
+  text-decoration: solid;
+}
+.linkss {
+  display: flex;
+  gap: 50px;
+  padding: 20px 0;
+  flex-wrap: nowrap;
+}
+.linkss i {
+  font-size: 45px;
+  box-shadow: rgba(15, 14, 14, 0.25) 0px 54px 55px,rgba(36, 35, 35, 0.12) 0px -12px 30px;
+  border-radius: 5px;
+  border-radius: 5px 10px;
+  text-align: center;
+}
+
+    /* Footer */
+    footer {
+    margin-top: 40px;
+   background: #f2f2f2;
+   padding: 40px 60px;
+   font-size: 14px;
+  }
+.foot-grid {
+  padding: 20px 45px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.footer-info,
+.footer-inf0 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-inf h4 {
+  font-size: 15px;
+  margin-bottom: 5px;
+  padding: 10px 0;
+}
+
+.links a {
+  color: #616161;
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+.last-foot {
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.last-foot a {
+  margin-right: 15px;
+  color: #616161;
+  text-decoration: none;
+}
+
+.last-foot a:hover {
+  text-decoration: underline;
+}
+
 
       @media(max-width: 640px) {
         .right {
@@ -162,12 +717,6 @@
   </head>
 
   <body>
-
-    <div class="box">
-      <h1>Changes</h1>
-      <button onclick="someChange()">Click To Change</button>
-    </div>
-
 
 
     <header>
@@ -222,17 +771,24 @@
       </div>
     </section>
 
-
-    <!-- Second Div -->
-     <br><div class="Sd">
-      <div class="second">
-      <img class="one" src="assets/images/cedS.png" alt="">
-      <img class="one" src="assets/images/cwdX.png" alt="">
-      <img src="assets/images/cwdX.png" alt="">
-      <img src="assets/images/sbd.png" alt="">
-      <img class="last" src="assets/images/cym.png" alt="">
+<!-- Blue section -->
+<section class="ask">
+      <div class="askcontent">
+        <div class="container">
+          <div><h1>Hi there.How can we help?</h1></div>
+          <div class="input">
+            <input type="text" placeholder="Ask me a question">
+            <i class="fa-regular fa-paper-plane send"></i>
+          </div>
+          <div class="ask-btn">
+            <button>Which pc is right for me?</button>
+            <button>sign in to my account</button>
+            <button>How can my business use Azure?</button>
+          </div>
+        </div>
       </div>
-     </div>
+    </section>
+
 
 
 <div>
@@ -278,55 +834,368 @@
 </div>
 </div>
 
+<!-- business -->
+ <section class="promo-card">
+      <div class="card-grid">
+        <div class="item card1">
+          <div class="promo-img">
+            <img src="assets/images/sirsended/card1.png" alt="laptop">
+          </div>
+          <div class="title">
+            <h4>Cyber Week</h4>
+            <h3>Save up to $700.00 on select Surface Pro, 13-inch</h3>
+            <p>
+              13.8 and 15-inch devices feature Windows 11 Pro, uncompromising
+              power, all-day battery life, and Intel® Core™ Ultra processors
+              (Series 2).
+            </p>
+          </div>
+          <div class="promo-btn">
+            <button>Shop now</button>
+          </div>
+        </div>
+
+        <div class="item card2">
+          <div class="promo-img">
+            <img src="assets/images/sirsended/card5.png" alt="">
+          </div>
+          <div class="title">
+            <h4>Cyber Week</h4>
+            <h3>Save up to $700 on select Surface Laptop, 15-inch</h3>
+            <p>
+              Deals are now live—save big on built-in AI and an expansive
+              15-inch display.
+            </p>
+          </div>
+          <div class="promo-btn">
+            <button>Shop now</button>
+          </div>
+        </div>
+        <div class="item card3">
+          <div class="promo-img">
+            <img src="assets/images/sirsended/card6.jpg" alt="">
+          </div>
+
+          <div class="title">
+            <h4>Cyber Week</h4>
+            <h3>Meet the computer you can talk to</h3>
+            <p>We typed, we clicked, now we're talking.</p>
+          </div>
+          <div class="promo-btn">
+            <button>Meet Windows 11</button>
+          </div>
+        </div>
+        <div class="item card4">
+          <div class="promo-img">
+            <img src="assets/images/sirsended/card8.png" alt="">
+          </div>
+
+          <div class="title">
+            <h4>Cyber Week</h4>
+            <h3>Purchase select Xbox Series X, get a protection plan</h3>
+            <p>
+              Get a 3-year Microsoft Complete protection plan bundled for $1
+              with your purchase of select Xbox Series X consoles.
+            </p>
+          </div>
+          <div class="promo-btn">
+            <button>Shop now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="business-card">
+      <div class="card">
+        <div class="card-info">
+          <div></div>
+          <div>
+            <h1>Xbox Design Lab controllers</h1>
+            <p>
+              Add free engraving and save up to 20% off select controllers and
+              components to give a gift that's uniquely theirs.
+            </p>
+          </div>
+          <a href="#" class="btnB">Design yours</a>
+        </div>
+        <div class="card-img">
+          <img src="assets/images/sirsended/showcase.jpg" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section class="business">
+      <h1>For Business</h1>
+      <div class="card-grid">
+        <div class="item card1">
+          <div class="promo-img">
+            <img src="https://images.unsplash.com/photo-1499914485622-a88fac536970?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8bGFwdG9wfGVufDB8fDB8fHww" alt="laptop">
+          </div>
+          <div class="title">
+            <h3>Up to $135 off select Surface Laptop for Business</h3>
+            <p>
+              13.8 and 15-inch devices feature Windows 11 Pro, uncompromising
+              power, all-day battery life, and Intel® Core™™™ Ultra processors
+              (Series 2).
+            </p>
+          </div>
+          <div class="promo-btn">
+            <button>Shop now</button>
+          </div>
+        </div>
+
+        <div class="item card2">
+          <div class="promo-img">
+            <img src="https://plus.unsplash.com/premium_photo-1711051475117-f3a4d3ff6778?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bGFwdG9wfGVufDB8fDB8fHww" alt="">
+          </div>
+          <div class="title">
+            <h3>Microsoft 365 Copilot</h3>
+            <p>
+              Save time and focus on the things that matter most with Al in
+              Microsoft 365 for business.
+            </p>
+          </div>
+          <div class="promo-btn">
+            <button>Learn more</button>
+          </div>
+        </div>
+
+        <div class="item card3">
+          <div class="promo-img">
+            <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fGxhcHRvcHxlbnwwfHwwfHx8MA%3D%3D" alt="">
+          </div>
+          <div class="title">
+            <h3>Get Microsoft Teams for your business</h3>
+            <p>
+              Online meetings, chat, real-time collaboration, and shared cloud
+              storage -all in one place.
+            </p>
+          </div>
+          <div class="promo-btn">
+            <button>Find the right plan for your business</button>
+          </div>
+        </div>
+
+        <div class="item card4">
+          <div class="promo-img">
+            <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fGxhcHRvcHxlbnwwfHwwfHx8MA%3D%3D" alt="">
+          </div>
+          <div class="title">
+            <h3>Join the era of Al</h3>
+            <p>
+              Create, communicate, and code with the latest Microsoft Al
+              solutions.
+            </p>
+          </div>
+          <div class="promo-btn">
+            <button>Explore Al solutions</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai">
+        <h1>Get to know AI and Copilot</h1>
+        <div class="grid-aicard">
+          <div class="aiitems aicard1">
+            <div class="promo-img">
+              <img src="https://media.istockphoto.com/id/1314315360/photo/beautiful-artistic-image-of-environment-nature-in-spring-or-summer.webp?a=1&b=1&s=612x612&w=0&k=20&c=l7pdPVsjbSbtCQw71ilwBxmKb56D7m9HCpM0YvESOKA=" alt="">
+            </div>
+
+            <div class="title">
+              <h3>Turning words into apps</h3>
+              <p>
+                "Vibe coding" allows people to build software by talking through
+                an idea with a Microsoft Al tool that writes the code.
+              </p>
+            </div>
+            <div class="promo-btn">
+              <button>Learn more</button>
+            </div>
+          </div>
+
+          <div class="aiitems aicard2">
+            <div class="promo-img">
+              <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bmF0dXJlfGVufDB8fDB8fHww" alt="">
+            </div>
+
+            <div class="title">
+              <h3>The future of conservation</h3>
+              <p>
+                Researchers hope that a new Al tool will help biologists locate
+                and restore bogs, marshes, and other vital wetlands.
+              </p>
+            </div>
+            <div class="promo-btn">
+              <button>Find out how</button>
+            </div>
+          </div>
+
+          <div class="aiitems aicard3">
+            <div class="promo-img">
+              <img src="https://images.unsplash.com/photo-1421789665209-c9b2a435e3dc?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fG5hdHVyZXxlbnwwfHwwfHx8MA%3D%3D" alt="">
+            </div>
+
+            <div class="title">
+              <h3>Your new on-call assistant</h3>
+              <p>
+                Here are six ways Researcher, an Al agent in Microsoft 365
+                Copilot, can help you knock your toughest work tasks out of the
+                park.
+              </p>
+            </div>
+            <div class="promo-btn">
+              <button>Learn more</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
 
-   <script>
+<!-- Slide -->
+  <section class="footer-card">
+      <div class="cards">
+        <div class="cards-info">
+          <div class=""></div>
+          <div>
+            <h1>Protecting biodiversity with AI</h1>
+            <p>
+              Microsoft's AI for Good Lab created Project SPARROW to observe
+              wildlife in remote locations.
+            </p>
+          </div>
 
-      const h1Element = document.querySelector('.box h1');
+           <a href="#" class="btnn">Learn More</a>
+        </div>
+        <div class="cards-img">
+          <img src="https://media.istockphoto.com/id/1127136934/photo/leopard-on-a-branch-of-a-large-tree-in-the-wild-habitat-during-the-day-about-sunlight.jpg?s=612x612&w=0&k=20&c=Y52ji53HoJ9GFlZKv427jsjCCq8EyQe6vT8yQdgmFuw=" alt="">
+        </div>
+      </div>
+      <div class="cards">
+        <div class="cards-info">
+          <div></div>
+          <div>
+            <h1>The lifeline behind every rescue</h1>
+            <p>
+              Digital tools from Microsoft are helping power progress for the
+              Costa Rican Red Cross and local communities.
+            </p>
+          </div>
 
-      const someChange = () => {
-        h1Element.style.color = 'red';
-        h1Element.style.fontSize = '40px';
-
-      }
-
-    </script>
-    <!-- Used to change and call another function -->
-
-    <script>
-      const rev = ScrollReveal({
-        
-      });
-
-
-
-      rev.reveal('.left', {
-        delay: 100,
-        duration: 1000,
-        reset: true,
-        origin: 'left',
-        distance: '100px'
-      });
-
-       rev.reveal('.hero', {
-        delay: 100,
-        duration: 1000,
-        reset: true,
-        origin: 'buttom',
-        distance: '100px'
-      });
-
-       rev.reveal('.right', {
-        delay: 100,
-        duration: 1000,
-        reset: true,
-        origin: 'right',
-        distance: '100px'
-      });
+           <a href="#" class="btnn">Learn More</a>
+        </div>
+        <div class="cards-img">
+          <img src="https://media.istockphoto.com/id/1165981632/photo/youre-in-a-safe-space-now.webp?a=1&b=1&s=612x612&w=0&k=20&c=tVjp89vZP_wp8MaBX2SMxIfikReJmpGH2gS0_wF6tlw=" alt="">
+        </div>
+      </div>
+    </section>
 
 
-    </script>
+
+<!-- Social Media -->
+    <section class="social-media">
+      <div class="social-container">
+        <h3>Follow Microsoft</h3>
+        <div class="linkss">
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </section>
+
+
+   <footer>
+      <div class="foot-grid">
+        <div class="footer-inf">
+          <h4>What's new</h4>
+          <div class="links">
+            <a href="">Surface Pro</a>
+            <a href="">Surface Laptop</a>
+            <a href="">Surface Laptop Studio 2</a>
+            <a href="">Copilot for organizations</a>
+            <a href="">Copilot for personal use</a>
+            <a href="">AI in Windows</a>
+            <a href="">Explore Microsoft products</a>
+            <a href="">Windows 11 apps</a>
+          </div>
+        </div>
+        <div class="footer-inf">
+          <h4>Microsoft Store</h4>
+          <div class="links">
+            <a href="">Account profile</a>
+            <a href="">Download Center</a>
+            <a href="">Microsoft Store support</a>
+            <a href="">Returns</a>
+            <a href="">Order tracking</a>
+            <a href="">Certified Refurbished</a>
+            <a href="">Microsoft Store Promise</a>
+            <a href="">Flexible Payments</a>
+          </div>
+        </div>
+        <div class="footer-inf">
+          <h4>Education</h4>
+          <div class="links">
+            <a href="">Microsoft in education</a>
+            <a href="">Devices for education</a>
+            <a href="">Microsoft Teams for Education</a>
+            <a href="">Microsoft 365 Education</a>
+            <a href="">How to buy for your school</a>
+            <a href="">Educator training and development</a>
+            <a href="">Deals for students and parents</a>
+            <a href="">AI for education</a>
+          </div>
+        </div>
+        <div class="footer-inf">
+          <h4>Business</h4>
+          <div class="links">
+            <a href="">Microsoft Cloud</a>
+            <a href="">Microsoft Security</a>
+            <a href="">Dynamics 365</a>
+            <a href="">Microsoft 365</a>
+            <a href="">Microsoft Power Platform</a>
+            <a href="">Microsoft Teams</a>
+            <a href="">Microsoft 365 Copilot</a>
+            <a href="">Small Business</a>
+          </div>
+        </div>
+        <div class="footer-inf">
+          <h4>Developer &amp; IT</h4>
+          <div class="links">
+            <a href="">Azure</a>
+            <a href="">Microsoft Developer</a>
+            <a href="">Microsoft Learn</a>
+            <a href="">Support for AI marketplace apps</a>
+            <a href="">Microsoft Tech Community</a>
+            <a href="">Microsoft Marketplace</a>
+            <a href="">Marketplace Rewards</a>
+            <a href="">Visual Studio</a>
+          </div>
+        </div>
+        <div class="footer-inf">
+          <h4>Company</h4>
+          <div class="links">
+            <a href="">Careers</a>
+            <a href="">About Microsoft</a>
+            <a href="">Company news</a>
+            <a href="">Privacy at Microsoft</a>
+            <a href="">Investors</a>
+            <a href="">Diversity and inclusion</a>
+            <a href="">Accessibility</a>
+            <a href="">Sustainability</a>
+          </div>
+        </div>
+      </div>
+      <div class="last-foot">
+        <div class="left-foot">
+          <a href="">English (United States)</a>
+          <a href="">Your Privacy Choices</a>
+          <a href="">Consumer Health Privacy</a>
+        </div>
+    </footer>
 
   </body>
 
 </html>
+
+
